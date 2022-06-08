@@ -7,3 +7,5 @@
 **Articles**
 
 •[Help with Installation](https://github.com/Quantamyt/FluidClient/wiki/Installation)
+
+•[Launcher](https://github.com/Quantamyt/FluidClient/wiki/Launcher)
