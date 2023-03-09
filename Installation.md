@@ -4,7 +4,7 @@
 
 To install the client **ONLY** download from
 
-•[The official website](https://fluidnetwork.gq/)
+•[The official website](https://fluidclient.gq/)
 
 **_Do not download from any other website._**
 
